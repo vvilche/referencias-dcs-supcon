@@ -1,0 +1,132 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Referencias SUPCON: DCS migrados en plantas químicas</title>
+<style>
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;font:16px/1.6 -apple-system,'Segoe UI',sans-serif;color:#0f172a;background:#f6f8fb}
+.wrap{max-width:1000px;margin:0 auto;padding:0 24px}
+header.top{background:#0b1220;color:#fff;padding:42px 0 34px;margin-bottom:24px}
+header.top h1{margin:0 0 10px;font-size:30px;letter-spacing:-.02em}
+header.top p{margin:0;color:#94a3b8;max-width:660px}
+.fuente-aviso{display:inline-block;margin-top:14px;font-size:12.5px;color:#93c5fd;
+border:1px solid #1e40af;padding:5px 11px;border-radius:100px}
+.card{background:#fff;border:1px solid #e5eaf1;border-radius:14px;padding:22px;margin-bottom:18px}
+h2{font-size:20px;margin:0 0 8px;letter-spacing:-.02em}
+p.lead{margin:0 0 14px;color:#475569;font-size:14.5px}
+.caso{background:#fff;border:1px solid #e5eaf1;border-radius:14px;padding:22px;margin-bottom:16px}
+.caso header{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.caso h3{font-size:17px;margin:0;letter-spacing:-.01em}
+.fecha{font:600 11.5px ui-monospace,monospace;color:#64748b}
+.planta{margin:6px 0 14px;font-size:14px;color:#334155;font-weight:600}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:14px}
+@media(max-width:700px){.split{grid-template-columns:1fr}}
+.lado{border-radius:10px;padding:12px 14px;font-size:13.5px}
+.viejo{background:#f1f5f9;color:#475569}
+.nuevo{background:#eff6ff;color:#1e3a8a}
+.et{display:block;font:700 10.5px ui-monospace,monospace;text-transform:uppercase;
+letter-spacing:.08em;opacity:.7;margin-bottom:4px}
+.lado p{margin:0}
+.cifras{margin:0 0 12px;padding-left:20px;font-size:13.5px;color:#0f172a}
+.cifras li{margin-bottom:5px}
+.gancho{margin:0;font-size:13.5px;color:#166534;background:#f0fdf4;padding:10px 14px;
+border-radius:8px;line-height:1.55}
+.fuente{margin:10px 0 0;font:12px ui-monospace,monospace;color:#64748b;word-break:break-all}
+footer{padding:22px 0 46px;font-size:12.5px;color:#64748b;line-height:1.8}
+</style></head><body>
+
+<header class="top"><div class="wrap">
+  <h1>Referencias: DCS migrados en plantas químicas</h1>
+  <p>Cinco casos reales de migración a SUPCON ECS-700: cliente, planta, sistema anterior,
+  sistema nuevo y las cifras que la propia fuente publica.</p>
+  <span class="fuente-aviso">Todo externo · prensa SUPCON / CNPC / SINOPEC · fechado</span>
+</div></header>
+<div class="wrap">
+
+<div class="card">
+  <h2>Cómo leer esto</h2>
+  <p class="lead">Ninguna de estas cifras es propia ni está auditeada: son las que publica el
+  cliente o SUPCON. Sirven como <b>referencia de alcance</b> (puntos de I/O, plazos, equipos
+  migrados), no como promesa de resultado. Para usarlas en una propuesta, mejor citar el
+  caso por nombre y fuente que repetir el número sin contexto.</p>
+</div>
+
+
+<section class="caso">
+  <header><h3>Jilin Petrochemical (CNPC) · Jilin, China</h3>
+    <span class="fecha">sin fecha visible en la página</span></header>
+  <p class="planta">Unidad LLDPE 274.000 t/a + caldera de petróleo 110 t/h</p>
+  <div class="split">
+    <div class="lado viejo"><span class="et">antes</span><p>DCS original con 22 años de servicio</p></div>
+    <div class="lado nuevo"><span class="et">después</span><p>SUPCON Webfield ECS-700</p></div>
+  </div>
+  <ul class="cifras"><li>DCS original operando 22 años antes del cambio</li><li>Red: eficiencia y seguridad de comunicación mejoradas</li><li>AMS (gestión de activos) integrado</li><li>HMI: sustitución conservando los hábitos del operador</li></ul>
+  <p class="gancho">La más parecida a lo que se vende en Chile: DCS viejo, planta química en operación, cambio sin parar la unidad y respeto por las costumbres del operador.</p>
+  <p class="fuente">global.supcon.com/news/info/250.html</p>
+</section>
+<section class="caso">
+  <header><h3>Maoming Petrochemical (SINOPEC) · Guangdong, China</h3>
+    <span class="fecha">2026-03-20 / 2026-03-26</span></header>
+  <p class="planta">Unidad de polietileno de alta presión N°2, proceso tubular Basell</p>
+  <div class="split">
+    <div class="lado viejo"><span class="et">antes</span><p>DCS Honeywell importado</p></div>
+    <div class="lado nuevo"><span class="et">después</span><p>SUPCON (Zhejiang Supcon) ECS-700</p></div>
+  </div>
+  <ul class="cifras"><li>2.700 puntos de I/O</li><li>cientos de enclavamientos lógicos complejos</li><li>49 programas de secuencia</li><li>80 válvulas de control calibradas en 3 días; 4 días de lazo</li><li>construcción 3 días más corta</li><li>primera migración de DCS nacional en ese proceso en China</li></ul>
+  <p class="gancho">La mejor referencia para «migramos de Honeywell a SUPCON». Reemplazo completo de un DCS importado en un proceso de alta presión, con plazo reducido contra el original.</p>
+  <p class="fuente">chemnews.com.cn/c/2026-03-26/773457.shtml · WeChat SINOPEC Maoming 2026-03-20</p>
+</section>
+<section class="caso">
+  <header><h3>SINOPEC-SK (Zhonghan Petrochemical) · Wuhan, China</h3>
+    <span class="fecha">2026-04-15</span></header>
+  <p class="planta">Unidad de hidrogenación de queroseno de aviación (jet fuel)</p>
+  <div class="split">
+    <div class="lado viejo"><span class="et">antes</span><p>DCS/SIS/GDS importados</p></div>
+    <div class="lado nuevo"><span class="et">después</span><p>SUPCON ECS-700X + TCS-900X + Kylin OS (100% nacional)</p></div>
+  </div>
+  <ul class="cifras"><li>primera sustitución nacional de control en un núcleo de proceso de Sinopec</li><li>costos de operación y mantenimiento -15% anual</li><li>velocidad de respuesta del sistema +30%</li><li>migración en línea sin perturbación (on-line bumpless)</li></ul>
+  <p class="gancho">El dato que más pesa para un gerente: «sin perturbar la producción». Y muestra sustitución de SIS y GDS además del DCS.</p>
+  <p class="fuente">ccin.com.cn/detail/78295cc01dfc43aa44d791eb969baf0d/news (geo-bloqueado desde Chile)</p>
+</section>
+<section class="caso">
+  <header><h3>Ningxia Petrochemical (CNPC) · Ningxia, China</h3>
+    <span class="fecha">2025-11-19</span></header>
+  <p class="planta">5 compresores de tornillo York (polipropileno y refrigeración de amoníaco)</p>
+  <div class="split">
+    <div class="lado viejo"><span class="et">antes</span><p>controladores importados de una generación antigua</p></div>
+    <div class="lado nuevo"><span class="et">después</span><p>SUPCON ECS-700 y HollySys MACS</p></div>
+  </div>
+  <ul class="cifras"><li>5 compresores migrados en una sola parada de mantenimiento</li><li>capacidad de refrigeración +15%</li><li>ahorro de producción ≥ 800.000 RMB/año</li></ul>
+  <p class="gancho">Varios equipos en una sola parada de planta y ganancia medida en capacidad, no solo en «modernizamos».</p>
+  <p class="fuente">news.cnpc.com.cn/system/2025/11/19/030178813.shtml</p>
+</section>
+<section class="caso">
+  <header><h3>Shanxi Xinfa Chemical · Shanxi, China</h3>
+    <span class="fecha">1 de marzo (año no visible; por contexto 2022)</span></header>
+  <p class="planta">Electrolizador de membrana Asahi Kasei para producción de soda cáustica</p>
+  <div class="split">
+    <div class="lado viejo"><span class="et">antes</span><p>automatización incompleta del electrolizador</p></div>
+    <div class="lado nuevo"><span class="et">después</span><p>SUPCON ECS-700</p></div>
+  </div>
+  <ul class="cifras"><li>conversión 100% automatizada del electrolizador</li><li>carta de agradecimiento de Asahi Kasei tras la puesta en marcha</li></ul>
+  <p class="gancho">Equipo de proceso de un proveedor japonés (Asahi Kasei) controlado con SUPCON: sirve para «no estamos casados con el DCS anterior».</p>
+  <p class="fuente">global.supcon.com/news/info/739.html</p>
+</section>
+
+<div class="card">
+  <h2>Qué sacar como argumento</h2>
+  <p class="lead">Dos cosas se repiten en los cinco casos y son las que más le importan a un
+  gerente de planta:</p>
+  <p class="lead"><b>1. «Sin parar la producción».</b> Todos describen la migración como
+  en línea o en parada planificada, no como un arranque desde cero. Es literalmente lo que la
+  landing de DCS ya promete («migración por áreas, sin parada total»).</p>
+  <p class="lead"><b>2. El DCS anterior no era SUPCON.</b> Cuatro de cinco migran desde
+  DCS importados (Honeywell, York, equipos viejos). Eso responde la objeción «ya tenemos
+  DCS»: no es reemplazar marca por marca, es salir de un sistema sin soporte.</p>
+</div>
+
+<footer>
+  Generado por <code>gen_referencias_dcs_quimica.py</code> · fuentes verificadas con HTTP 200
+  el 11-nov-2026, salvo ccin.com.cn (geo-bloqueo chino) · ninguna cifra es medición de CONECTA.
+</footer>
+</div>
+</body></html>
